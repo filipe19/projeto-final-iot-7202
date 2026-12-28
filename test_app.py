@@ -2,7 +2,7 @@ from app import IDENTIFICADOR, app
 
 
 def test_aluno_id():
-    assert IDENTIFICADOR == "aluno-7202"
+    assert IDENTIFICADOR == "aluno-9999"
 
 
 def test_health():
